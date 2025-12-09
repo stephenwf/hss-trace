@@ -469,6 +469,9 @@ function ManifestDetails({ slug }: { slug: string }) {
         <div className="flex flex-col">
           <LocaleString className="text-xl font-bold">{data.manifest.label}</LocaleString>
           <div className="flex items-center gap-2">
+            <a className="underline" href={`https://theseusviewer.org/?iiif-content=${IIIF_URL}${slug}/manifest.json`}>
+              Open Viewer
+            </a>
             <a className="underline" href={`${IIIF_URL}${slug}/manifest.json`}>
               Manifest URL
             </a>
